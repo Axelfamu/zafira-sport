@@ -268,7 +268,7 @@ document.getElementById("checkout-btn").addEventListener("click", () => {
     const lista = carrito.map(i => `- ${i.nombre} [Talla ${i.talla}] ($${i.precio} MXN)`).join("%0A");
     const total = cartTotalPrice.textContent;
     const mensaje = `Hola ZAFIRA SPORT, quiero hacer este pedido:%0A${lista}%0ATotal: $${total} MXN`;
-    window.open(`https://wa.me/5210000000000?text=${mensaje}`, "_blank");
+    window.open(`https://wa.me/523521560374?text=${mensaje}`, "_blank");
 });
 
 mostrarProductos();
