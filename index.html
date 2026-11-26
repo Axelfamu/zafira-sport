@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZAFIRA SPORT | Brilla en cada desafío</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo-container">
+            <img src="img/logo.jpeg" alt="Logo Zafira Sport" class="nav-logo">
+            <span>ZAFIRA SPORT</span>
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#catalogo">Colección</a></li>
+                <li><a href="#instagram">Instagram</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+            </ul>
+        </nav>
+        <div class="cart-icon" id="cart-btn" title="Ver bolsa">
+            <i class="fa-solid fa-bag-shopping"></i>
+            <span id="cart-count">0</span>
+        </div>
+    </header>
+
+    <!-- Sección Principal (Hero con Impacto Visual) -->
+    <section id="inicio" class="hero">
+        <div class="hero-glow hero-glow-1"></div>
+        <div class="hero-glow hero-glow-2"></div>
+
+        <div class="hero-inner">
+            <div class="hero-text">
+                <span class="hero-pill">
+                    <i class="fa-solid fa-sparkles"></i> NUEVA COLECCIÓN DEPORTIVA
+                </span>
+                <h1>BRILLA EN <span>CADA DESAFÍO</span></h1>
+                <p>Prendas deportivas de alta compresión, diseño moldeador y acabado elegante creadas para que entrenes con seguridad y estilo dentro y fuera del gym.</p>
+
+                <div class="hero-actions">
+                    <a href="#catalogo" class="btn-primary">Explorar Colección</a>
+                    <a href="https://www.instagram.com/zafira_sport_mx/" target="_blank" rel="noopener noreferrer" class="btn-secondary-ig">
+                        <i class="fa-brands fa-instagram"></i> @zafira_sport_mx
+                    </a>
+                </div>
+
+                <div class="hero-highlights">
+                    <div class="highlight-box">
+                        <strong>Cero Transparencias</strong>
+                        <span>Ajuste firme y cómodo</span>
+                    </div>
+                    <div class="highlight-divider"></div>
+                    <div class="highlight-box">
+                        <strong>Tallas CH – EG</strong>
+                        <span>Guía de medidas incluida</span>
+                    </div>
+                    <div class="highlight-divider"></div>
+                    <div class="highlight-box">
+                        <strong>Pedido Directo</strong>
+                        <span>Bolsa + WhatsApp rápido</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="hero-ring-outer">
+                    <div class="hero-ring-inner">
+                        <img src="img/logo.jpeg" alt="Zafira Sport Logo" class="hero-logo">
+                    </div>
+                </div>
+
+                <div class="floating-badge floating-badge-top">
+                    <i class="fa-solid fa-dumbbell"></i>
+                    <div>
+                        <strong>Fuerza & Estilo</strong>
+                        <span>Rose Gold Edition</span>
+                    </div>
+                </div>
+
+                <div class="floating-badge floating-badge-bottom">
+                    <i class="fa-brands fa-instagram"></i>
+                    <div>
+                        <strong>@zafira_sport_mx</strong>
+                        <span>Outfits & Novedades</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   <section id="catalogo" class="catalog-section">
+        <h2>Nuestra Colección</h2>
+
+        <div class="search-bar">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" id="search-input" placeholder="Buscar prenda (ej. legging, top, set, rose)...">
+        </div>
+
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="todos">Todos</button>
+            <button class="filter-btn" data-filter="leggings">Leggings</button>
+            <button class="filter-btn" data-filter="tops">Tops</button>
+            <button class="filter-btn" data-filter="sets">Sets</button>
+        </div>
+
+        <div class="size-guide-trigger">
+            <button type="button" id="open-size-guide" class="size-guide-btn">
+                <i class="fa-solid fa-ruler-horizontal"></i> Guía de tallas
+            </button>
+        </div>
+
+        <div class="products-grid" id="products-container"></div>
+    </section>
+
+    <!-- Sección Informativa: Por qué Zafira Sport & Cómo Comprar -->
+    <section id="nosotros" class="info-section">
+        <div class="info-container">
+            <h2>¿Por qué elegir ZAFIRA SPORT?</h2>
+            <p class="section-subtitle">Diseñamos prendas deportivas que combinan tecnología textil, soporte y elegancia para acompañarte en cada rutina.</p>
+
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                    <h3>Cero Transparencias</h3>
+                    <p>Tejidos de alta densidad probados para sentadillas y movimientos de alto impacto con total seguridad.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                    <h3>Ajuste Moldeador</h3>
+                    <p>Pretina alta con compresión cómoda que estiliza tu silueta sin enrollarse ni apretar de más.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon"><i class="fa-solid fa-wind"></i></div>
+                    <h3>Tela Transpirable</h3>
+                    <p>Tecnología de secado rápido que mantiene tu piel fresca desde el calentamiento hasta el último set.</p>
+                </div>
+            </div>
+
+            <!-- Proceso de compra y Preguntas Frecuentes -->
+            <div class="faq-wrapper">
+                <h3>Preguntas Frecuentes y Envíos</h3>
+
+                <div class="faq-item">
+                    <button type="button" class="faq-question">
+                        <span>¿Cómo realizo mi pedido?</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Elige tus prendas y tallas en el catálogo, agrégalas a tu bolsa y presiona <strong>"Enviar pedido por WhatsApp"</strong>. Confirmamos disponibilidad al instante y coordinamos tu pago y entrega.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button type="button" class="faq-question">
+                        <span>¿Hacen entregas locales y envíos?</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Sí, contamos con entregas personales acordadas por WhatsApp/DM y envíos seguros a todo México con número de guía.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button type="button" class="faq-question">
+                        <span>¿Cómo cuido mis prendas deportivas Zafira?</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Lávalas a mano o en ciclo delicado con agua fría, sin suavizante ni secadora, para conservar la elasticidad y el acabado original por mucho más tiempo.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="instagram" class="ig-section">
+        <div class="ig-content">
+            <i class="fa-brands fa-instagram ig-icon"></i>
+            <h2>Comunidad @zafira_sport_mx</h2>
+            <p>Explora nuestros lanzamientos, outfits deportivos y contenido creado para el proyecto escolar de ZAFIRA SPORT.</p>
+
+            <div class="ig-grid">
+                <a href="https://www.instagram.com/zafira_sport_mx/" target="_blank" rel="noopener noreferrer" class="ig-card">
+                    <img src="img/Post1.jpeg" alt="Publicación 1 Zafira Sport">
+                    <div class="ig-card-body">
+                        <span class="ig-tag">Lanzamiento</span>
+                        <p>Nueva colección diseñada para entrenar con firmeza y estilo.</p>
+                    </div>
+                </a>
+
+                <a href="https://www.instagram.com/zafira_sport_mx/" target="_blank" rel="noopener noreferrer" class="ig-card">
+                    <img src="img/Post2.jpeg" alt="Publicación 2 Zafira Sport">
+                    <div class="ig-card-body">
+                        <span class="ig-tag">Entrenamiento</span>
+                        <p>Comodidad sin costuras incómodas en cada sesión.</p>
+                    </div>
+                </a>
+
+                <a href="https://www.instagram.com/zafira_sport_mx/" target="_blank" rel="noopener noreferrer" class="ig-card">
+                    <img src="img/Post3.jpeg" alt="Publicación 3 Zafira Sport">
+                    <div class="ig-card-body">
+                        <span class="ig-tag">Brilla en cada desafío</span>
+                        <p>Únete a nuestra comunidad en Instagram y no te pierdas nada.</p>
+                    </div>
+                </a>
+            </div>
+
+            <a href="https://www.instagram.com/zafira_sport_mx/" target="_blank" rel="noopener noreferrer" class="btn-outline">Ver perfil @zafira_sport_mx</a>
+        </div>
+    </section>
+
+    <!-- Modal del Carrito (Diseño Boutique) -->
+    <div id="cart-modal" class="modal">
+        <div class="modal-content cart-modal-box">
+            <div class="cart-header">
+                <div class="cart-title-group">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <h3>Tu Bolsa Zafira</h3>
+                </div>
+                <button type="button" class="close-btn" id="close-cart" aria-label="Cerrar">&times;</button>
+            </div>
+
+            <div id="cart-items" class="cart-items-list"></div>
+
+            <div class="cart-footer">
+                <div class="cart-total-row">
+                    <span>Total estimado</span>
+                    <strong>$<span id="cart-total-price">0</span> MXN</strong>
+                </div>
+                <button id="checkout-btn" class="btn-primary full-width whatsapp-checkout-btn">
+                    <i class="fa-brands fa-whatsapp"></i> Enviar pedido por WhatsApp
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Guía de Tallas -->
+    <div id="size-guide-modal" class="modal">
+        <div class="modal-content size-guide-content">
+            <span class="close-btn" id="close-size-guide">&times;</span>
+            <h3>Guía de Tallas — ZAFIRA SPORT</h3>
+            <p class="size-guide-note">Medidas orientativas en centímetros. Si buscas un ajuste de mayor compresión, elige una talla menor; si prefieres más holgura, sube una talla.</p>
+            <div class="table-wrapper">
+                <table class="size-table">
+                    <thead>
+                        <tr>
+                            <th>Talla</th>
+                            <th>Cintura (cm)</th>
+                            <th>Cadera (cm)</th>
+                            <th>Busto (cm)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>CH</strong></td>
+                            <td>60 – 65</td>
+                            <td>86 – 91</td>
+                            <td>80 – 85</td>
+                        </tr>
+                        <tr>
+                            <td><strong>M</strong></td>
+                            <td>66 – 71</td>
+                            <td>92 – 97</td>
+                            <td>86 – 91</td>
+                        </tr>
+                        <tr>
+                            <td><strong>G</strong></td>
+                            <td>72 – 78</td>
+                            <td>98 – 104</td>
+                            <td>92 – 98</td>
+                        </tr>
+                        <tr>
+                            <td><strong>EG</strong></td>
+                            <td>79 – 86</td>
+                            <td>105 – 112</td>
+                            <td>99 – 106</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 ZAFIRA SPORT — Brilla en cada desafío.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
